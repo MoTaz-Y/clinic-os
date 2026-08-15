@@ -1,0 +1,19 @@
+{
+  "name": "clinic-os",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "db:generate": "pnpm --filter @clinic-os/infrastructure prisma generate",
+    "db:push": "pnpm --filter @clinic-os/infrastructure db:push",
+    "db:studio": "pnpm --filter @clinic-os/infrastructure prisma studio"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "turbo": "^1.13.0",
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
